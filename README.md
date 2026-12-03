@@ -31,7 +31,7 @@ End-to-end analytics project on a retail customer transaction dataset, moving da
 | `Customer_Behaviour_Analysis.ipynb` | Python/pandas cleaning and feature engineering notebook |
 | `customer_shopping_behavior.sql` | SQL schema and 10 analytical queries |
 | `customer_shoppping.pbix` | Power BI dashboard file |
-| `Customer_Shopping_Behavior_Report.docx` | Final written report |
+| `Customer_Shopping_Behavior_Report.pdf` | Final written report |
 
 ## Dataset Summary
 
